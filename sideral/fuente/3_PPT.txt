@@ -1,0 +1,383 @@
+=== PAGE 1 ===
+Gestión Documental: Exp.: 11015/2026
+PLIEGO DE PRESCRIPCIONES TÉCNICAS DEL PROCEDIMIENTO DE LICITACIÓN DE
+SERVICIOS DE FORMACIÓN EN ASISTENCIA TECNICA ESCUELAS MUNICIPALES
+IMPARTIDOS POR EL ÁREA DE DEPORTES:
+TENIS Y PADEL
+DISPOSICIONES COMUNES
+1.- OBJETO DEL CONTRATO Y PRESTACIÓN
+1.1. Objeto. La prestación de servicios consistentes en la impartición de formación y
+entrenamiento en las Escuelas Municipales, de Tenis y de Pádel en la Ciudad Deportiva
+Municipal Navafría de Moralzarzal.
+1.2. Necesidad que se atiende. El Ayuntamiento de Moralzarzal ejerce como competencia
+propia la promoción del deporte y de las instalaciones deportivas y la ocupación del tiempo
+libre (art. 25.2.l de la Ley 7/1985, Reguladora de las Bases del Régimen Local) y, en su
+ejercicio, ofrece a la población las Escuelas Municipales de Tenis y de Pádel en la Ciudad
+Deportiva Municipal Navafría. El contrato tiene por finalidad garantizar la continuidad de
+estas escuelas, que se vienen prestando mediante contrato de servicios (el último, 2023-
+2026, prorrogado hasta el 10 de octubre de 2026), para atender una demanda estimada de
+(145, 175) alumnos por temporada, (infantiles y adultos), distribuidos en grupos de iniciación
+y perfeccionamiento, en horario de tarde de lunes a viernes y los sábados por la mañana. Se
+persigue la enseñanza y progresión técnica de cada disciplina conforme a la programación
+de cada temporada, la formación en valores deportivos y la adquisición de hábitos higiénico-
+deportivos, y la participación de los alumnos en competiciones. La impartición requiere
+personal con la titulación o habilitación exigida por la Ley 6/2016 de la Comunidad de Madrid
+y el Decreto 57/2024, del que el Ayuntamiento no dispone en medida suficiente, según el
+informe de insuficiencia de medios del expediente (art. 116.4.f LCSP). Esta descripción debe
+coincidir con la de la memoria justificativa (art. 28 LCSP).
+1.3. Alcance. El servicio comprende: a) la impartición de las clases y entrenamientos de los
+grupos de cada escuela en los horarios del apartado 3; b) la coordinación técnica de las
+escuelas (apartado 5.1); c) la programación, el seguimiento y la evaluación de la temporada
+(apartado 4); d) la participación técnica en competiciones; e) la tramitación de fichas y
+licencias federativas en los términos del apartado 4.
+1.4. Exclusiones. No forman parte del contrato el mantenimiento, la limpieza y la vigilancia
+de las instalaciones.
+1.5. Lotes. Se licita como un único contrato, sin división en lotes, por los motivos que constan
+en el informe justificativo del expediente (art. 99.3.b LCSP).
+Página 1
+=== PAGE 2 ===
+2.- CONDICIONES TÉCNICAS GENERALES
+El contratista debe contar con el personal cualificado y suficiente para la correcta prestación
+del servicio.
+El adjudicatario deberá ajustarse a los horarios de los grupos y a los espacios que fije la
+Concejalía de Deportes en el calendario de cada temporada, en función de la demanda de
+alumnado. La Concejalía comunicará los horarios y sus variaciones al coordinador designado
+por la empresa, que organizará a su personal para cubrirlos.
+El servicio se realizará en el curso escolar como norma general de la segunda semana de
+septiembre a las tres últimas semanas de junio (según calendario escolar); no se prestará en
+las fechas correspondientes a los periodos de vacaciones previamente publicados por la
+Concejalía de Deportes según calendario escolar por temporada.
+3.- CONDICIONES TÉCNICAS PARTICULARES PARA PRESTAR EL SERVICIO.
+Gestión Documental: Exp.: 11015/2026
+Horarios, turnos y cualificación de los medios humanos adscritos al servicio son los
+establecidos en este apartado y en el apartado 5.
+En la temporada 2026-2027 los horarios orientativos son los siguientes. La columna «Horas»
+expresa las horas semanales de cada fila (número de grupos × días × 1 hora). La Concejalía
+podrá variar grupos y horarios en función de la matrícula:
+GRUPOS LUNES MARTES MIERCOLES JUEVES VIERNES HORAS
+PAD X1 10:30 a 11:30 10:30 a 11:30 2
+PAD X1 11:30 A 12:30 11:30 A 12:30 2
+PAD X3 18:30 A 19:30 18:30 A 19:30 6
+PAD X3 19:30 A 20:30 19:30 A 20:30 6
+PAD X2 20:30 A 21:30 20:30 A 21:30 4
+PINF X2 17:30 A 18:30 17:30 A 18:30 4
+PINF X2 17:15 A 18:15 17:15 A 18:15 4
+PAD X3 18:15 A 19:15 18:15 A 19:15 6
+PAD X3 19:15 A 20:15 19:15 A 20:15 6
+PADEL
+PAD X3 19:15 A 20:15 19:15 A 20:15 6
+PINF X1 17:00 A 18:00 1
+PAD X1 18:00 A 19:00 1
+PAD X 2 19:00 A 20:00 2
+PAD X2 20:00 A 21:00 2 SABADO
+PAD X1 2 10:00 A 11:00
+PAD X1 2 11:00 A 12:00
+PINF X1 2 12:00 A 13:00
+PINF X1 2 13:00 A 14:00
+GRUPOS LUNES MARTES MIERCOLES JUEVES VIERNES HORAS
+TINF X1 17:30 A 18:30 17:30 A 18:30 2
+TAD X1 18:30 A 19:30 18:30 A 19:30 2
+TAD X1 19:30 A 20:30 19:30 A 20:30 2
+TAD X1 20:30 A 21:30 20:30 A 21:30 2
+TENIS
+TINF X1 18:15 A 19:15 18:15 A 19:15 2
+TAD X1 19:15 A 20:15 19:15 A 20:15 2
+TINF X1 17:00 A 18:00 1
+TINF X1 18:00 A 19:00 1
+En el cuadro de pádel, la fila PAD X3 de martes y jueves de 19:15 a 20:15 aparece dos veces:
+es otro grupo, ya que se utilizan dos pistas y dos profesores.
+Página 2
+=== PAGE 3 ===
+Gestión Documental: Exp.: 11015/2026
+Los grupos del sábado (X1, una hora) figuran con 2 horas semanales: Se refiere a sábado y
+domingo. Sería grupo de fin de semana
+4.- OBLIGACIONES GENERALES derivadas del contrato.
+El adjudicatario del contrato viene obligado a:
+1. Adscribir el profesorado requerido mínimo de la disciplina, tenis o pádel, para impartir
+las clases a todos aquellos alumnos matriculados en las Escuelas deportivas municipales,
+en los horarios de los grupos fijados conforme al apartado 3, y designar un
+Coordinador/a del servicio para mediar como interlocutor en las gestiones y
+organización con los servicios municipales. Las comunicaciones e instrucciones de la
+Concejalía relativas a la ejecución se dirigirán a este coordinador, que será quien las
+traslade al personal de la empresa.
+El adjudicatario deberá contar con técnicos y monitores que posean las titulaciones
+académicas o habilitaciones profesionales específicas que exige la Ley 6/2016, de 24 de
+noviembre, por la que se ordena el ejercicio de las profesiones del deporte en la
+Comunidad de Madrid, para sus funciones y el Decreto 57/2024, de 29 de mayo.
+Asimismo, deberá tener suscrito y vigente durante todo el contrato un seguro de
+responsabilidad civil que cubra los daños personales y materiales causados a los usuarios
+o a terceros con ocasión de la prestación del servicio, en los términos de los artículos 6 a
+9 del Decreto 57/2024. La cobertura mínima será de 600.000 € por siniestro y año, con un
+sublímite de 300.000 € por víctima, correspondiente a una prestación de servicios con
+hasta 50 usuarios simultáneos en la instalación (art. 8.2 del Decreto 57/2024). Si la póliza
+es colectiva, deberá identificar expresamente a cada profesional asegurado. El
+adjudicatario acreditará la póliza y su renovación anual ante el responsable del contrato
+antes del inicio del servicio y en cada renovación, y comunicará cualquier incidencia que
+afecte a la cobertura o a su vigencia.
+Dentro de las obligaciones informará a la Concejalía, antes del inicio del servicio y con
+cada nueva incorporación, mediante declaración responsable, del cumplimiento de la Ley
+6/2016 y del Decreto 57/2024, y aportará el listado de trabajadores adscritos con su
+nombre, cualificación, función y póliza de seguro asociada.
+El adjudicatario deberá contar con técnicos y monitores que certifiquen con carácter anual
+y siempre antes de iniciar el servicio y en cada nueva incorporación la certificación negativa
+del Registro Central de Delincuentes Sexuales. No podrá prestar el servicio quien no la
+acredite.
+2. Realizar una programación de la temporada, que deberá contener al menos los
+siguientes apartados:
+• Objetivos generales por categoría.
+• Contenidos a trabajar por trimestre.
+• Periodización de la temporada.
+• Criterios a implementar para formar en valores deportivos.
+• Criterios de evaluación de los progresos individuales y de equipo trimestrales.
+Página 3
+=== PAGE 4 ===
+Gestión Documental: Exp.: 11015/2026
+3. Realizar reuniones informativas sobre el desarrollo de la actividad con la Coordinación
+Técnica de la Concejalía de Deportes, estableciendo un mínimo de una vez al mes.
+4. usuarios.
+Tramitar las fichas y licencias correspondientes. El coste de estas recaerá en los
+5. A la tramitación y satisfacción de los costes de las licencias de profesor asociado a la
+actividad, en la Federación correspondiente, si procede para la competición de tenis o
+pádel.
+6. Realizar el control técnico de los alumnos, así como las tutorías informativas de los
+alumnos de forma periódica, con una frecuencia marcada por la Concejalía.
+7. Realización de cursos y entrenamientos especiales dirigidos a actividades oficiales, así
+como la organización técnica de todas aquellas actividades relacionadas con el objeto del
+contrato que proponga la Concejalía de Deportes.
+8. Control de los alumnos en clase de modo mensual, informando de la asistencia a clase
+de alumnos. Los partes de asistencia se aportarán con medios digitales. Así como el
+cumplimiento de objetivos de la programación anual se presentará en modo
+programación al comienzo de la temporada, grado de cumplimiento justificado de
+programa y objetivos de un modo trimestral y memoria final al término de la temporada.
+9. Presentar listados de asistencia de alumnos en formato digital, así como inventario e
+incidencias y cumplimiento de programación.
+10. Mantener el control y estado de la instalación, durante el uso de esta, velando por
+que los alumnos cumplan la normativa de uso de instalaciones deportivas, y comunicar al
+responsable del contrato las incidencias o desperfectos que detecte. El mantenimiento,
+la limpieza y la vigilancia de la instalación no forman parte del contrato.
+11. Mantener el control y estado de las equipaciones deportivas y el material asociados
+a los deportes implicados, durante su uso en clase.
+12. Presentar informe mensual sobre la actividad, según modelo entregado por la
+Concejalía de Deportes. El responsable del contrato podrá requerir la acreditación
+documental del alta en la Seguridad Social y de los seguros del personal adscrito.
+13. Aportar la uniformidad del profesorado, que llevará la identificación de la empresa y
+podrá incluir la mención «Escuelas Municipales de Moralzarzal» como identificación de la
+actividad. El personal la utilizará en las clases, competiciones y actos de las escuelas.
+14. El contratista viene obligado si así lo acordase la Concejalía de Deportes, a facilitar
+un servicio de control de calidad externo, para valorar el nivel de satisfacción de los
+Página 4
+=== PAGE 5 ===
+Gestión Documental: Exp.: 11015/2026
+usuarios, con el fin de aplicar medidas sobre el servicio a través de los indicadores de
+calidad definidos previamente (satisfacción media de 3 puntos sobre 5). La Concejalía de
+Deportes solicitará de un modo trimestral datos de satisfacción de usuarios en encuesta
+libre, donde la empresa adjudicataria estará obligada a la toma de datos en los siguientes
+parámetros de grado de satisfacción de (1 a 5):
+a) Calidad del profesorado.
+b) Calidad de la instalación.
+c) Estado de la instalación.
+d) Limpieza.
+e) Material didáctico.
+f) Horarios.
+g) Comunicación con el alumno
+Se considerará cumplido el nivel de calidad cuando la satisfacción media sea igual o
+superior a 3 puntos sobre 5.
+15. El contratista de las escuelas de TENIS y PADEL, tendrá la posibilidad de organización
+de campamentos de verano deportivos meses de junio y julio y campamentos de
+tecnificación periodos de vacaciones, periodos no escolares en parones escolares Navidad
+y semana santa.
+Esta condición de derecho se sostiene en modalidad de riesgo y ventura por parte de los
+contratistas, siempre que se informe este derecho con 90 días de antelación del inicio los
+campamentos de verano o campus, mediante proyecto según modelo de concejalía de
+deportes.
+La concejalía de deportes asignara los espacios disponibles para el desarrollo del deporte.
+Este hecho deberá estar contemplado en el proyecto “a)Mejoras y criterios de
+adjudicación precisados de juicio de valor”.
+El Ayuntamiento asumirá la responsabilidad de:
+1.- La difusión de las escuelas.
+2.- La coordinación general de las escuelas, incluyendo el control, seguimiento y
+evaluación de las mismas, para lo cual designará un técnico encargado de la misma.
+3.- La elaboración del calendario y la asignación de los espacios para la realización de
+las mismas.
+4.- La inscripción de los participantes en escuelas y la elaboración de los listados de
+cada grupo, que facilitará al adjudicatario para la realización del control de asistencia.
+5.- Espacios deportivos adecuados en el horario de impartición, así como material
+básico para el desarrollo pedagógico de la actividad.
+5. Medios a adscribir:
+Página 5
+=== PAGE 6 ===
+Gestión Documental: Exp.: 11015/2026
+La titulación mínima del personal técnico será la exigida por la Ley 6/2016, de 24 de
+noviembre, y el Decreto 57/2024, de 29 de mayo, para ejercer como Monitor Deportivo en
+el área de actividad física deportiva de carácter formativo (arts. 8 y 14 de la Ley 6/2016), en
+tenis o en pádel según la escuela. Son válidas las siguientes titulaciones:
+• Técnico Deportivo o Técnico Deportivo Superior en la modalidad;
+• Técnico Superior en Animación de Actividades Físicas y Deportivas, o el título que lo
+sustituya;
+• Licenciatura o Grado en Ciencias de la Actividad Física y del Deporte;
+• las formaciones del periodo transitorio equiparadas por la disposición adicional
+segunda de la Ley 6/2016;
+• la habilitación o acreditación obtenida conforme al Decreto 57/2024.
+El personal que dirija a deportistas o equipos en competición federada deberá reunir la
+cualificación de Entrenador Deportivo (arts. 9 y 15 de la Ley 6/2016).
+Personal y medios adscritos:
+5.1.- Coordinador de las Escuelas de Tenis y Pádel : Realizar la dirección técnica y asistir
+técnicamente dentro de las actividades marcadas en sus calendarios que la Concejalía de
+Deportes pueda organizar. A este efecto la empresa adjudicataria deberá nombrar un
+coordinador con una cualificación requerida mínima de Técnico Deportivo de Nivel 2 de tenis
+y/o pádel según corresponda o Entrenador Nivel II por la Federación de Tenis o de Pádel de
+Madrid.
+Realizar la coordinación técnica de la Escuela, realizando las siguientes funciones:
+• Llevar un seguimiento y comunicación continua de las sesiones de entrenamiento con
+los técnicos de la Escuela.
+• Asignar unas pautas comunes de organización para llevar a cabo durante la sesión de
+entrenamiento.
+• Realizar un control (Inventario) del material específico de la Escuela.
+• Coordinar los horarios de entrenamiento y competición.
+• Marcar los objetivos generales y específicos a lograr en las diferentes etapas formativas
+de los jugadores y equipos.
+• Fijar hábitos higiénico-deportivos a inculcar por los técnicos.
+• Implantar la formación en valores deportivos de la Escuela de Moralzarzal.
+• Establecer mecanismos de control de la asistencia a los entrenamientos de alumnos,
+que serán llevados a cabo por los técnicos de cada uno de los grupos.
+• Realizar informes valorando los hechos que así lo requieran, informando a la
+Coordinación Técnica de la Concejalía de Deportes de Moralzarzal.
+• Realizar la dirección técnica del equipo o equipos de la Escuela de los que es
+responsable, si procede.
+5.2.- Monitores o técnicos Escuela
+Realizar la dirección técnica del equipo-os de los que es responsable, realizando las
+siguientes funciones:
+• Llevar un seguimiento y comunicación continua con el coordinador de la Escuela.
+Página 6
+=== PAGE 7 ===
+Gestión Documental: Exp.: 11015/2026
+• Realizar un control y cuidado del material específico del equipo que es responsable.
+• Realizar tareas para lograr los objetivos generales y específicos marcados por la
+coordinación
+técnica.
+• Inculcar hábitos higiénico-deportivos en sus alumnos.
+• Llevar una hoja de seguimiento de la asistencia de los alumnos a entrenamientos y
+partidos.
+• Realizar una reunión de comienzo de temporada y otra de fin de la misma con los
+padres de los alumnos, así como fijar tutorías con aquellos que así lo requieran durante
+la temporada.
+5.3.- Sustitución del personal. En caso de ausencia de un monitor, la empresa lo sustituirá por
+otro con la titulación exigida, comunicándolo al responsable del contrato.
+5.4.- Personal a subrogar. La información sobre las condiciones de los contratos de los
+trabajadores a los que afecta la subrogación figura en el Anexo I.
+6.- DIMENSIONAMIENTO DEL SERVICIO
+A efectos de dimensionar el servicio se estiman, por temporada, los siguientes datos:
+Escuela Alumnos estimados Horas semanales de
+Horas semanales de
+clase (apartado 3)
+coordinación
+Tenis 55 (25 + 30) 14 2
+Pádel 120 60 4
+Total 175 74 6
+7.- RESPONSABLE DEL CONTRATO
+El órgano de contratación designará un responsable del contrato (art. 62 LCSP), al que
+corresponderá supervisar la correcta ejecución de las prestaciones y dirigir sus instrucciones
+al coordinador de la empresa. Se propone que sea el Coordinador del Área de Deportes.
+8.- CONFIDENCIALIDAD, PROTECCIÓN DE DATOS Y TRATAMIENTO DE LA
+INFORMACIÓN.
+El adjudicatario de este contrato actuará como encargado de tratamiento de datos de
+carácter personal obligándose especialmente a lo siguiente:
+1º) Deberá guardar la debida confidencialidad y secreto sobre los hechos, informaciones,
+conocimientos, documentos y otros elementos a los que tenga acceso con motivo de la
+prestación del servicio, sin que pueda conservar copia o utilizarlos para cualquier finalidad
+distinta a las expresamente recogidas en el presente pliego, incurriendo en caso contrario
+en las responsabilidades previstas en la legislación vigente. Igualmente, deberá informar a
+sus empleados de que sólo pueden tratar la información del Ayuntamiento para cumplir los
+servicios objeto de este pliego y también de la obligación de no hacer públicos, ceder o
+enajenar cuantos datos conozcan. Esta obligación subsistirá aún después de la finalización
+del contrato.
+Página 7
+=== PAGE 8 ===
+Gestión Documental: Exp.: 11015/2026
+2º) Asimismo, deberá incluir una cláusula de confidencialidad y secreto en los términos
+descritos en los contratos laborales que suscriban los trabajadores destinados a la prestación
+del servicio objeto del presente pliego.
+3º) Únicamente tratará los datos personales a los que tenga acceso para la prestación del
+contrato conforme al contenido de este pliego de prescripciones técnicas y a las
+instrucciones que el órgano de contratación le pueda especificar en concreto. No aplicará o
+utilizará los datos personales indicados con fin distinto al previsto en el contrato, ni los
+comunicará, ni siquiera para su conservación, a otras personas salvo autorización expresa del
+responsable del tratamiento, en los términos previstos en el Reglamento (UE) 2016/679,
+General de Protección de Datos, y en la Ley Orgánica 3/2018, de 5 de diciembre, de
+Protección de Datos Personales y garantía de los derechos digitales.
+4º) El encargo de tratamiento tendrá el contenido del artículo 28 del Reglamento (UE)
+2016/679: objeto (gestión de las escuelas), duración (la del contrato), tipo de datos
+(identificativos y de contacto del alumnado, en su mayoría menores, y de sus familias),
+categorías de interesados, medidas de seguridad, prohibición de subencargar sin
+autorización y devolución o destrucción de los datos al finalizar el contrato.
+9.- DOCUMENTACIÓN DE SOPORTE DE LA FACTURACIÓN
+El adjudicatario entregará cada mes al responsable del contrato, en formato digital, el parte
+de asistencia de alumnos por grupo y por hora impartida, que servirá de soporte para
+conformar la factura.
+10.- COORDINACIÓN DE ACTIVIDADES EMPRESARIALES
+El adjudicatario cumplirá las obligaciones de coordinación de actividades empresariales del
+Real Decreto 171/2004, de 30 de enero, en la Ciudad Deportiva Municipal, e intercambiará
+con el Ayuntamiento, antes del inicio del servicio, la información sobre los riesgos y las
+medidas preventivas.
+11.
+- TRASPASO DEL SERVICIO AL FINALIZAR EL CONTRATO
+Al término del contrato, el adjudicatario entregará al responsable del contrato los listados
+de alumnos y grupos, las programaciones, la memoria final de la última temporada y el
+inventario del material de las escuelas.
+ANEXO I. INFORMACIÓN SOBRE LAS CONDICIONES DE LOS CONTRATOS DE LOS
+TRABAJADORES A SUBROGAR (artículo 130 LCSP)
+1. Obligación de subrogación. De acuerdo con el artículo 25, «Subrogación del personal»,
+del V Convenio colectivo estatal de instalaciones deportivas y gimnasios (BOE de 26 de enero
+de 2024), el adjudicatario quedará obligado a subrogarse como empleador en las relaciones
+laborales del personal relacionado a continuación, en los términos y con los requisitos que
+establece dicho artículo. La subrogación procede cuando una empresa sustituye a otra en la
+actividad por cambio de contrata, concesión, cesión, rescate o figura similar, por finalización
+total o parcial de la contrata. Afecta al personal en activo con una antigüedad mínima de
+cinco meses en el servicio anterior a su finalización efectiva, cualquiera que sea su modalidad
+Página 8
+=== PAGE 9 ===
+Gestión Documental: Exp.: 11015/2026
+contractual, y al que se encuentre en situación de reserva de puesto (incapacidad temporal,
+excedencia, maternidad u otras análogas) con la misma antigüedad mínima. La obligación de
+subrogación deriva del convenio colectivo, no de este pliego. El Ayuntamiento facilita la
+información a los efectos del artículo 130.1 LCSP.
+2. Información facilitada por la empresa que viene prestando el servicio (registro de entrada
+de 19/06/2026, CSV 28090IDOC29B465F7651EE9245B6):
+Trabajador Categoría Tipo de
+Jornada Antigüedad Vencimiento Salario bruto
+Pactos en
+contrato
+anual (€)
+vigor / otra
+(código)
+información
+Trabajador 1 Monitor
+unidisciplinar
+200 50 % 03/10/2022 N/A 12.326,40
+Trabajador 2 Monitor
+unidisciplinar
+200 50 % 01/01/2025 N/A 12.326,40
+Trabajador 3 Monitor
+unidisciplinar
+200 30 % 19/11/2021 N/A 7.395,84
+Trabajador 4 Monitor
+unidisciplinar
+300 35 % 03/09/2025 N/A 7.549,92 En situación
+de baja
+laboral
+Trabajador 5 Monitor
+unidisciplinar
+300 15 % 25/11/2022 N/A 3.235,68
+Total 180 % 42.834,24
+Convenio colectivo de aplicación: V Convenio colectivo estatal de instalaciones deportivas y
+gimnasios. Según la empresa, la jornada de los trabajadores está basada en la demanda
+actual de 145 alumnos, pudiendo verse incrementada o reducida según la variación de
+grupos existente.
+3. La información se facilita tal como la ha proporcionado la empresa que viene prestando el
+servicio. Si, producida la subrogación, los costes laborales fueran superiores a los que
+resultan de esta información, el contratista tendrá acción directa contra el antiguo contratista
+(art. 130.5 LCSP).
+En Moralzarzal, a fecha y firma electrónica
+El Coordinador de Deportes
+El Concejal delegado
+Página 9

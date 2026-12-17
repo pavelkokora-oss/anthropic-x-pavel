@@ -1,0 +1,283 @@
+=== PAGE 1 ===
+ANEXO II. ESTUDIO ECONÓMICO-FINANCIERO DEL CONTRATO
+Servicio para la impartición de las Escuelas Municipales de Tenis y Pádel · Expediente
+11015/2026
+Sigue la estructura del apartado 7 del PPT («Precio del contrato»): dimensionamiento, costes directos de personal,
+comparación entre el convenio y los datos de subrogación, coordinación, estructura completa del coste y
+justificación de los precios unitarios. Se ajusta al convenio colectivo aplicable y a los arts. 100, 101, 102, 130 y 309
+LCSP. El presupuesto base de licitación se fija en 72.000 € anuales sin IVA, sin modificaciones previstas; este
+estudio justifica que cubre los costes de convenio en cada anualidad. En marrón y entre corchetes van los datos
+que debe confirmar el Área de Deportes o Intervención; mientras no se confirmen, las cifras afectadas son
+provisionales.
+1. MARCO NORMATIVO
+• LCSP. El presupuesto base de licitación debe ser adecuado a los precios del mercado
+y desglosarse en costes directos e indirectos y otros eventuales gastos. Cuando el coste
+de los salarios forme parte del precio, se indicarán los costes salariales estimados a
+partir del convenio de referencia, desagregados por género y categoría profesional
+(art. 100.2). El valor estimado incluye las prórrogas y las modificaciones previstas (art.
+101). El precio será cierto y adecuado al mercado (art. 102). En los servicios puede
+fijarse por unidades de ejecución o de tiempo (art. 309).
+• Subrogación (art. 130 LCSP y art. 25 del convenio). El adjudicatario debe subrogar al
+personal que presta el servicio. La información sobre su coste debe facilitarse en el
+pliego, pero el presupuesto se calcula con el convenio sectorial (apartado 3.4).
+• Convenio de referencia: V Convenio colectivo estatal de instalaciones deportivas y
+gimnasios (BOE de 26/01/2024), grupo profesional III. Jornada anual: 1.752 horas
+efectivas (art. 26). Las tablas salariales cubren hasta el 31/12/2025; desde entonces el
+convenio se prorroga por años, con efectos del 1 de enero, y el incremento es el IPC
+real del año anterior más 0,5 %, aplicable aunque las tablas no se publiquen en el BOE
+(art. 39). Para 2026: IPC de diciembre de 2025 (2,9 %, INE) más 0,5 % = 3,4 %. Plus de
+transporte: 3,00 € por día trabajado en 2025 (art. 40).
+• Sin revisión de precios (art. 103 LCSP). En los contratos de servicios sin inversión que
+se recupere en cinco años o más, los costes de mano de obra no se revisan. Por eso el
+estudio comprueba que el presupuesto anual cubre la subida salarial de cada ejercicio
+del contrato (apartado 6).
+2. DIMENSIONAMIENTO DEL SERVICIO
+Alumnos
+estimados
+55 (25 + 30) Escuela Horas semanales
+Horas semanales
+Semanas
+Meses
+Horas
+de clase
+de coordinación
+lectivas
+lectivos
+anuales
+Tenis 14 2 36 10 576
+Pádel 120 60 4 36 10 2.304
+Total 175 74 6 2.880
+Las horas de clase son la suma de la columna «Horas» del horario orientativo del apartado 3.
+Gestión Documental: Exp.: 11015/2026 · Anexo II del PPT · Estudio económico-financiero Página 1 de 6
+=== PAGE 2 ===
+3. COSTES DIRECTOS DE PERSONAL
+3.1. Personal a subrogar
+Datos facilitados por la empresa que presta el servicio (registro de entrada de 19/06/2026).
+Categoría de todos los trabajadores: monitor unidisciplinar. Seguridad Social a cargo de la
+empresa calculada al 35 %, el tipo que utiliza el PPT.
+Trabajador Contrato
+(código) Jornada Salario bruto
+anual
+Seguridad Social
+(35 %) Coste anual Salario/hora
+equivalente
+Trabajador 1 200 50 % 12.326,40 € 4.314,24 € 16.640,64 € 14,07 €
+Trabajador 2 200 50 % 12.326,40 € 4.314,24 € 16.640,64 € 14,07 €
+Trabajador 3 200 30 % 7.395,84 € 2.588,54 € 9.984,38 € 14,07 €
+Trabajador 4 300 35 % 7.549,92 € 2.642,47 € 10.192,39 € 12,31 €
+Trabajador 5 300 15 % 3.235,68 € 1.132,49 € 4.368,17 € 12,31 €
+Total 180 % 42.834,24 € 14.991,98 € 57.826,22 € 13,58 €
+(media)
+El salario/hora equivalente es el salario a jornada completa dividido entre 1.752 horas.
+3.2. Coste por hora de convenio (2026 y 2027)
+Siguiendo los conceptos del apartado 7 del PPT, con las tablas de 2025 del convenio
+actualizadas un 3,4 % para 2026 (art. 39) y un 5,4 % para 2027, IPC de octubre de 2026 (4,9
+%) más 0,5 %: provisional; sustituir por el IPC de diciembre de 2026 cuando lo publique el
+INE:
+Concepto (€/hora) Monitor 2026 Coordinador
+2026 Monitor 2027 Coordinador
+2027
+Salario base hora (convenio 2025:
+9,52 / 9,75) 9,84 10,08 10,37 10,62
+Complemento de movilidad (× 14 /
+1.752 h) 1,48 1,51 1,56 1,59
+Plus de transporte (conversión del
+PPT) 0,50 0,50 0,50 0,50
+Retribución bruta hora 11,82 12,09 12,43 12,71
+Con Seguridad Social (35 %) 15,96 16,32 16,78 17,16
+Con absentismo (8 %) 17,24 17,63 18,12 18,53
+Monitor: grupo III, nivel II. Coordinador: grupo III, nivel I. El salario/hora del personal a
+subrogar (12,31-14,07 €) supera el salario base de convenio y el que toma el PPT (10,47 €).
+La comparación detallada figura en el apartado 3.3.
+Respecto del cálculo del PPT, se advierte que el «prorrateo de vacaciones (8 %)» duplica un
+coste ya incluido: el salario hora de convenio resulta de dividir el salario anual, que retribuye
+las vacaciones, entre las horas efectivas. Se mantiene el 8 % de absentismo y sustituciones.
+Conversión del plus de transporte (3,00 € por día) a 0,50 €/h: responde a 6 horas de servicio
+por día y trabajador.
+3.3. Comparación entre el convenio y los datos de subrogación
+Retribución anual de convenio (grupo III, nivel II: salario base más complemento de movilidad
+× 14) aplicada a la jornada de cada trabajador, frente al salario bruto declarado por la
+Gestión Documental: Exp.: 11015/2026 · Anexo II del PPT · Estudio económico-financiero Página 2 de 6
+=== PAGE 3 ===
+empresa saliente. A jornada completa, el convenio supone 19.182,95 € en 2025 y 19.835,17
+€ en 2026 (estimación con +3,4 %). No se incluye el plus de transporte, que depende de los
+días trabajados.
+% sobre
+Trabajador Jornada Salario
+declarado
+Convenio
+Diferencia
+Convenio
+Diferencia
+convenio
+2025
+2025
+2026 (est.)
+2026
+2026
+Trabajador 1
+(200) 50 % 12.326,40 9.591,48 +2.734,92 9.917,59 +2.408,81 +24,3 %
+Trabajador 2
+(200) 50 % 12.326,40 9.591,48 +2.734,92 9.917,59 +2.408,81 +24,3 %
+Trabajador 3
+(200) 30 % 7.395,84 5.754,89 +1.640,95 5.950,55 +1.445,29 +24,3 %
+Trabajador 4
+(300) 35 % 7.549,92 6.714,03 +835,89 6.942,31 +607,61 +8,8 %
+Trabajador 5
+(300) 15 % 3.235,68 2.877,44 +358,24 2.975,28 +260,40 +8,8 %
+Total 180 % 42.834,24 34.529,32 +8.304,92 35.703,32 +7.130,92 +20,0 %
+Diferencias:
+• Los cinco trabajadores cobran por encima del convenio. La diferencia total es de
+7.130,92 € brutos al año frente al convenio de 2026, unos 9.627 € de coste empresa
+con la Seguridad Social al 35 %.
+• Los tres contratos indefinidos (código 200) superan el convenio en un 24,3 %; los dos
+fijos discontinuos (código 300), en un 8,8 %. Los dos grupos tienen salarios/hora
+distintos (14,07 € y 12,31 €).
+• La diferencia puede deberse a complementos personales, pactos individuales o
+condiciones de empresa, o a que el salario declarado incluya conceptos que la tabla no
+recoge (plus de transporte, antigüedad, nocturnidad…).
+3.4. Criterio para el presupuesto: convenio sectorial
+La doctrina de las juntas consultivas y de los tribunales de recursos contractuales toma como
+referencia del coste salarial el convenio colectivo sectorial aplicable, no las condiciones
+particulares del personal a subrogar:
+• JCCA de la Comunidad de Madrid, Informe 1/2021, de 18 de febrero: con carácter
+general, el convenio que debe utilizarse para calcular el coste salarial del presupuesto
+es el sectorial aplicable en el lugar de prestación del servicio, y la plantilla que se
+computa es la necesaria para prestar el servicio que se contrata.
+• TACRC: ha considerado inadmisible que el valor estimado tenga que fijarse en función
+de una cláusula de subrogación y de los costes que indique la empresa saliente
+(Resolución 1260/2022), y ha declarado que el coste del personal subrogado no es un
+límite determinante del precio, que debe fijarse según las necesidades reales del
+contrato (Resolución de 4 de abril de 2024).
+• Tribunales autonómicos: el Tribunal de Contratación de Madrid ha señalado que la
+normativa de contratación no obliga a aplicar el convenio de empresa al fijar el
+presupuesto (Resolución 126/2024), y el de Andalucía, que calcular un coste superior
+Gestión Documental: Exp.: 11015/2026 · Anexo II del PPT · Estudio económico-financiero Página 3 de 6
+=== PAGE 4 ===
+al del convenio es una opción del órgano de contratación, no una obligación
+(Resolución 411/2024).
+Por tanto, el presupuesto se calcula con el convenio sectorial (apartado 6). El coste real del
+personal a subrogar (escenario B) se recoge como contraste: el órgano de contratación
+puede tomarlo en consideración para reducir el riesgo de que la licitación quede desierta,
+pero no está obligado a ello.
+4. COORDINACIÓN TÉCNICA
+El servicio requiere 6 horas semanales de coordinación (216 horas al año): 2 en tenis y 4 en
+pádel.
+La coordinación la realiza alguno de los cinco trabajadores a subrogar, dentro de su jornada,
+o un coordinador adicional. En el segundo caso, hay que añadir su coste: unas 216 h × 18,53
+€/h = 4.002,48 € con el coste de convenio de 2027, antes de gastos generales y beneficio.
+5. OTROS COSTES DIRECTOS
+Concepto Origen en el
+PPT Tratamiento Importe anual
+Seguro de responsabilidad civil (mínimo de
+600.000 € por siniestro y año, art. 8.2 del
+Decreto 57/2024)
+Ap. 4.1 Gastos generales Incluido en GG
+Prevención de riesgos laborales, coordinación de
+actividades empresariales (RD 171/2004) y
+formación
+Ap. 4.1 Gastos generales Incluido en GG
+Certificado negativo del Registro Central de
+Delincuentes Sexuales Ap. 4.1 Sin coste 0,00 €
+Licencias federativas de técnico (100 × 20,00 €) Ap. 4.5 Coste directo 500,00 €
+Uniformidad del profesorado (5 × 500,00 €) Ap. 4.14 Coste directo 3.000,00 €
+Control de calidad externo Ap. 4.15 Coste directo 3.500,00 €
+Traslados a competiciones Tabla del ap. 7 Coste directo 2.000,00 €
+Total otros costes directos 9.000,00 €
+El seguro de responsabilidad civil y la prevención de riesgos son costes de estructura de la
+empresa, comunes a toda su plantilla, y se consideran incluidos en el porcentaje de gastos
+generales; no se suman como costes directos para no contarlos dos veces. El material básico
+y las instalaciones los aporta el Ayuntamiento; las mejoras de material que oferten los
+licitadores no se presupuestan. Los otros costes directos se mantienen sin actualizar en todas
+las anualidades.
+6. ESTRUCTURA DEL COSTE Y PRESUPUESTO BASE DE LICITACIÓN (art. 100.2 LCSP)
+El presupuesto base de licitación se fija en 72.000,00 € anuales sin IVA por temporada
+completa de 10 meses lectivos (7.200,00 € por mes lectivo; 25,00 € por hora de servicio).
+Como no cabe revisión de precios por costes de mano de obra (art. 103 LCSP), se comprueba
+que cubre, en cada ejercicio, los costes directos de convenio actualizados y los gastos
+generales:
+Gestión Documental: Exp.: 11015/2026 · Anexo II del PPT · Estudio económico-financiero Página 4 de 6
+=== PAGE 5 ===
+Concepto (sin IVA) 2027 2028 2029 2030 Total
+Meses lectivos 10 10 10 6 36
+Incremento salarial del año 5,4 % 2,5 % 2,5 % 2,5 %
+Coste hora monitor / coordinador 18,12 / 18,53 18,57 / 18,99 19,01 / 19,44 19,46 / 19,90
+Costes directos de personal 52.274,16 53.572,32 54.841,68 33.684,08 194.372,24
+Otros costes directos 9.000,00 9.000,00 9.000,00 5.400,00 32.400,00
+Total costes directos 61.274,16 62.572,32 63.841,68 39.084,08 226.772,24
+Gastos generales (10 %) 6.127,42 6.257,23 6.384,17 3.908,41 22.677,23
+Beneficio industrial resultante 4.598,42 3.170,45 1.774,15 207,51 9.750,53
+Beneficio industrial sobre costes
+directos 7,5 % 5,1 % 2,8 % 0,5 % 4,3 %
+Presupuesto base de licitación 72.000,00 72.000,00 72.000,00 43.200,00 259.200,00
+Desglose por categoría profesional en 2027 (art. 100.2 LCSP): monitores, 2.664 h a 18,12 €/h
+= 48.271,68 € coordinación, 216 h a 18,53 €/h = 4.002,48 €.
+Desglose por género: la relación de subrogación no indica el género de cada trabajador.
+Conclusión. El presupuesto de 72.000 € anuales cubre en todas las anualidades los costes
+salariales de convenio y los gastos generales, por lo que se ajusta al criterio doctrinal del
+apartado 3.4. El margen para beneficio industrial se reduce cada año: del 7,5 % en 2027 al
+0,5 % en el último semestre de 2030. La subida de 2027 es provisional (IPC de octubre de
+2026) y la de 2028-2030 es un supuesto (objetivo de inflación del BCE, 2 %, más 0,5 %). Si la
+inflación se mantiene cerca del 5 %, el presupuesto dejaría de cubrir los gastos generales en
+las prórrogas: valorar si se justifica así o se fija un presupuesto distinto para cada anualidad.]
+Escenario B, coste real del personal a subrogar (contraste).
+Concepto Importe anual
+Salarios del personal a subrogar 42.834,24 €
+Seguridad Social a cargo de la empresa (35 %) 14.991,98 €
+Absentismo y sustituciones (8 %) 4.626,10 €
+Otros costes directos 9.000,00 €
+Total costes directos 71.452,32 €
+Gastos generales (10 %) y beneficio industrial (8 %) 12.861,42 €
+Total sin IVA 84.313,74 €
+Con los salarios que declara la empresa saliente, el coste anual (84.313,74 €) supera en
+12.313,74 € el presupuesto de 72.000 €, y eso sin actualizar esos salarios a 2027. Como se
+razona en el apartado 3.4, el presupuesto se calcula con el convenio sectorial y el órgano de
+contratación no está obligado a cubrir las condiciones particulares del personal a subrogar.
+El riesgo práctico es que no haya licitadores o que las ofertas resulten ajustadas, no la
+ilegalidad del presupuesto.
+7. PRECIOS UNITARIOS DE LICITACIÓN (arts. 102.4 y 309 LCSP)
+El precio se fija por alumno inscrito y mes lectivo; los grupos de un solo día semanal se
+abonan al 50 %. Precios unitarios de licitación, IVA excluido:
+Gestión Documental: Exp.: 11015/2026 · Anexo II del PPT · Estudio económico-financiero Página 5 de 6
+=== PAGE 6 ===
+Grupo Precio alumno/mes
+Alumnos Meses Importe sin IVA
+sin IVA
+Tenis 2 días 45,00 € 25 10 11.250,00 €
+Tenis 1 día (se
+abona al 50 %)
+22,50 € 30 10 6.750,00 €
+Pádel 45,00 € 120 10 54.000,00 €
+Total 175 72.000,00 €
+Los licitadores ofertarán un precio para cada grupo, sin superar los de licitación. Se abonarán
+los alumnos inscritos en cada grupo y mes lectivo al precio ofertado, sin superar el
+presupuesto anual. El reparto por escuelas es el del expediente: tenis, 18.000,00 €(11.250,00
+€ + 6.750,00 €) y pádel, 54.000,00 €.
+Justificación: con 175 alumnos, la temporada equivale a 1.600 alumnos-mes a precio
+completo (250 de tenis de dos días, 150 de tenis de un día computados al 50 % y 1.200 de
+pádel). El coste de convenio de 2027 sin beneficio industrial, costes directos más gastos
+generales (67.401,58 €, equivale a 42,13 € por alumno-mes, por debajo del precio de
+licitación de 45,00 €. El precio de 45,00 € equivale a 25,00 € por hora de servicio (72.000 € /
+2.880 h).
+8. VALOR ESTIMADO Y ANUALIDADES
+Concepto (sin IVA) Importe
+Periodo inicial: enero 2027-junio 2028 (1,6 temporadas) 115.200,00 €
+Prórroga 1: septiembre 2028-junio 2029 72.000,00 €
+Prórroga 2: septiembre 2029-junio 2030 72.000,00 €
+Modificaciones previstas No se prevén
+Valor estimado (art. 101 LCSP) 259.200,00 €
+El valor estimado es inferior al umbral de regulación armonizada de los servicios del anexo
+IV (750.000 € y superior al límite del procedimiento abierto simplificado.
+Ejercicio Periodo Meses lectivos Importe sin IVA
+2027 Enero-junio y septiembre-diciembre 10 72.000,00 €
+2028 Enero-junio (fin del periodo inicial) 6 43.200,00 €
+2028 Septiembre-diciembre (prórroga 1) 4 28.800,00 €
+2029 Enero-junio y septiembre-diciembre
+(prórrogas 1 y 2) 10 72.000,00 €
+2030 Enero-junio (prórroga 2) 6 43.200,00 €
+Total 36 259.200,00 €
+Distribución a 7.200 € por mes lectivo. Año-340-22706. Tipo de IVA 21%.
+Moralzarzal, a la fecha de la firma electrónica.
+Técnico responsable del Área de Deportes.
+Vicesecretario-Interventor
+Gestión Documental: Exp.: 11015/2026 · Anexo II del PPT · Estudio económico-financiero Página 6 de 6

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example AE demo: Claude for Madrid's SIDERAL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf9f5;--ink:#141413;--muted:#5e5d59;--line:#e8e6dc;--oat:#f0eee6;--surface:#fff;--accent:#c6613f;--accent-soft:#f5e4dc;
+--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans)}
+.wrap{max-width:900px;margin:0 auto;padding:44px 24px 56px}
+.kicker{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font:500 36px/1.15 var(--serif);margin:12px 0 0;letter-spacing:-.01em}
+h2{font:500 28px/1.2 var(--serif);margin:8px 0 0}
+.context{margin:20px 0 0;padding:16px 20px;background:var(--oat);border-radius:14px;font-size:15px;color:#2b2a27}
+.context p{margin:0 0 8px}.context p:last-child{margin:0}
+.arrow{margin:28px 0 10px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
+.arrow::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px 30px 26px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.doc .for{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row .k{font-weight:600}
+.rows{margin-top:18px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:var(--accent-soft);border-radius:12px;padding:16px 16px 14px}
+.tile .n{font:500 38px/1 var(--serif);color:var(--accent)}
+.tile .t{margin-top:8px;font-weight:500}
+.tile .s{margin-top:4px;font-size:13px;color:var(--muted)}
+ul{margin:6px 0 0;padding-left:18px}li{margin-bottom:4px}
+a{color:var(--accent)}
+details{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+.small{font-size:13px;color:var(--muted)}
+.foot{margin-top:30px;font-size:12.5px;color:var(--muted)}
+@media (max-width:700px){.row{grid-template-columns:1fr;gap:4px}.tiles{grid-template-columns:1fr}h1{font-size:28px}.doc{padding:22px 18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">For the Anthropic Madrid team</div>
+  <h1>An example of a demo I could prepare for an AE before a client meeting.</h1>
+  <div class="context">
+    <p><b>The opportunity.</b> The Comunidad de Madrid runs SIDERAL (&euro;3.2M to 2028) to support its towns under 20,000 people. Its main new piece is an AI assistant that prepares public tenders, rolling out from early 2027. No vendor has been named yet. <a href="https://www.eldiariodemadrid.es/tecnologia/madrid-ayuntamientos-municipios-plataforma-inteligente-burocracia/20261130123515148367.html">Source</a></p>
+    <p><b>Why it's worth it.</b> The budget is small, so the point is not revenue. It could be a first public-sector reference in Spain: a regional government using Claude for its towns, a visible case that helps open the next public-sector deals.</p>
+    <p><b>The demo.</b> I tested Claude on a real town tender and turned the result into the one-pager below, the way an AE would show it to the region. In a real meeting it would be in Spanish.</p>
+  </div>
+
+  <div class="arrow">What the client sees</div>
+
+  <div class="doc">
+    <div class="for">For the Comunidad de Madrid &middot; SIDERAL</div>
+    <h2>Claude for public tenders: already tested on one of your towns</h2>
+
+    <div class="rows">
+      <div class="row"><div class="k">Your task</div><div>Small towns must prepare tender files that follow procurement law (LCSP), usually without an in-house legal team. SIDERAL wants an AI assistant to help them.</div></div>
+
+      <div class="row"><div class="k">What we tested</div><div>A real tender published by Moralzarzal (14,600 people) on 1 Dec 2026: 5 documents, 123 pages. We asked Claude to do the two jobs your assistant needs to do.</div></div>
+
+      <div class="row"><div class="k">Results</div><div class="tiles">
+        <div class="tile"><div class="n">5 of 7</div><div class="t">key decisions matched your staff's</div><div class="s">Claude wrote the tender from a 6-line brief.</div></div>
+        <div class="tile"><div class="n">14 of 15</div><div class="t">errors caught</div><div class="s">Claude checked your already published tender.</div></div>
+      </div></div>
+
+      <div class="row"><div class="k">Extra value</div><div>Claude flagged 25 problems in total, 11 of them missed by the manual check. The most serious:
+        <ul>
+          <li>the bid deadline was 1 day shorter than the law allows;</li>
+          <li>the cost study was published 9 days late;</li>
+          <li>two documents contradicted each other on how bids are scored.</li>
+        </ul>
+        Caught before publishing, problems like these don't turn into appeals or delays.</div></div>
+
+      <div class="row"><div class="k">Next step</div><div>Run Claude on 10 of your recent tenders and measure the results together with your team.</div></div>
+    </div>
+
+    <details>
+      <summary>Full results and how it works</summary>
+      <p class="small">One Claude skill in Spanish with two modes: draft a tender file from a short request, or review all documents together before publishing. Legal thresholds checked against the official BOE text.<br>
+      <a href="run/B_revision.html">Full review (25 issues)</a> &middot; <a href="run/A_borrador.html">Claude's draft</a> &middot; <a href="run/C_comparacion.html">Draft vs real tender</a> &middot; <a href="SKILL.html">The skill</a> &middot; <a href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=flsbNZAxjuCIzo3LHNPGcQ%3D%3D">The real tender</a></p>
+    </details>
+  </div>
+
+  <div class="foot">Prototype by Pavel Kokora, not legal advice. Recorded Claude runs from 11 Dec 2026 on public documents; no claim that the tender is invalid. Not affiliated with or endorsed by Anthropic, the Comunidad de Madrid or the Ayuntamiento de Moralzarzal.</div>
+</div>
+</body>
+</html>
